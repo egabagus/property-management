@@ -63,7 +63,8 @@ export default function UserAdd() {
                                 label="Name"
                                 name="name"
                                 rules={[
-                                    {required: true}
+                                    {required: true},
+                                    {min: 4}
                                 ]}
                             >
                                 <Input placeholder="Enter name..."/>
@@ -74,7 +75,8 @@ export default function UserAdd() {
                                 label="Email"
                                 name="email"
                                 rules={[
-                                    {required: true}
+                                    {required: true},
+                                    {type: "email"}
                                 ]}
                             >
                                 <Input placeholder="Enter email..."/>

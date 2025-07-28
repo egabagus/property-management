@@ -34,6 +34,16 @@ class RoleController extends Controller
 
     public function add()
     {
-        return Inertia::render('role/add');
+        $permissions = \App\Models\Permission::all()->map(function ($permission) {
+            return [
+                'id' => $permission->id,
+                'name' => $permission->name,
+                'model' => $permission->model,
+            ];
+        });
+
+        return Inertia::render('role/add', [
+            'permissions' => $permissions
+        ]);
     }
 }

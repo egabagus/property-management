@@ -19,5 +19,9 @@ class DatabaseSeeder extends Seeder
             'name' => 'Admin',
             'email' => 'admin@ticketing.test',
         ]);
+        
+        $this->call([
+            PermissionSeeder::class,
+        ]);
     }
 }

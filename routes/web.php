@@ -27,6 +27,10 @@ Route::middleware(['auth', 'verified'])->group(function () {
         Route::get('/data', [App\Http\Controllers\RoleController::class, 'data'])->name('roles.data');
         Route::get('/add', [App\Http\Controllers\RoleController::class, 'add'])->name('roles.add');
     });
+
+    Route::group(['prefix' => 'permissions'], function () {
+        Route::get('/data', [App\Http\Controllers\PermissionController::class, 'data'])->name('permissions.data');
+    });
 });
 
 require __DIR__.'/settings.php';
