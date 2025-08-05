@@ -60,7 +60,7 @@ export function DataTable({
 
     const footer = () => {
         if (!data) return null;
-        
+
         const { from, to, total } = data;
         return (
             <div className="text-xs text-gray-500">Showing <b>{from}-{to}</b> data from <b>{total}</b> records</div>
@@ -71,7 +71,7 @@ export function DataTable({
         <div className="p-6 rounded-xl shadow-xl">
             <div className="flex justify-between mb-4">
                 <div>
-                    <Button icon={<DownOutlined/>} variant="filled" color="default" iconPosition="end">Actions</Button>
+                    <Button icon={<DownOutlined />} variant="filled" color="default" iconPosition="end">Actions</Button>
                 </div>
                 <div className="flex justify-end gap-4">
                     <div className="w-full">
@@ -83,7 +83,7 @@ export function DataTable({
                         />
                     </div>
                     <div>
-                        <Button icon={<FilterOutlined/>}>Filter</Button>
+                        <Button icon={<FilterOutlined />}>Filter</Button>
                     </div>
                 </div>
             </div>

@@ -31,6 +31,11 @@ Route::middleware(['auth', 'verified'])->group(function () {
     Route::group(['prefix' => 'permissions'], function () {
         Route::get('/data', [App\Http\Controllers\PermissionController::class, 'data'])->name('permissions.data');
     });
+
+    Route::group(['prefix' => 'developers'], function () {
+        Route::get('/', [App\Http\Controllers\DeveloperController::class, 'index'])->name('developers.index');
+        Route::get('/data', [App\Http\Controllers\DeveloperController::class, 'data'])->name('developers.data');
+    });
 });
 
 require __DIR__.'/settings.php';

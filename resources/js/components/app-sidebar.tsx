@@ -23,6 +23,11 @@ const mainNavItems: NavItem[] = [
         href: route('roles.index'),
         icon: ShieldCheck
     },
+    {
+        title: 'Developers',
+        href: route('developers.index'),
+        icon: UsersRound
+    },
 ];
 
 const footerNavItems: NavItem[] = [

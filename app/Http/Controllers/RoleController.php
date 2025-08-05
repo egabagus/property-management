@@ -15,8 +15,6 @@ class RoleController extends Controller
 
     public function data(Request $request)
     {
-        // Logic to fetch roles data, similar to UserController's data method
-        // This is a placeholder; actual implementation will depend on your Role model and requirements
         $query = Role::query();
 
         if ($search = $request->search) {
